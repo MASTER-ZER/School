@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التقديم - School Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="loader-wrapper"><div class="loader"></div></div>
+    <nav class="navbar"><div class="container"><a href="index.html" class="nav-logo">School <span>Master</span></a><ul class="nav-menu"><li class="nav-item"><a href="about.html" class="nav-link">من نحن</a></li><li class="nav-item"><a href="teachers.html" class="nav-link">المدرسون</a></li><li class="nav-item"><a href="application.html" class="nav-link active cta-button-nav">التقديم الآن</a></li></ul></div></nav>
+    <main class="page-main">
+        <section id="application" class="section">
+            <div class="container">
+                <h2 class="section-title fade-in">نموذج التقديم للقبول</h2>
+                <div id="printableArea" style="display: none;"><h2>استمارة تقديم للقبول</h2><p id="printableContent"></p><button class="print-button" onclick="window.print()">اطبع الاستمارة</button><button class="reset-button" onclick="location.reload()">تقديم طلب جديد</button></div>
+                <form id="registrationForm">
+                    <div id="formMessage"></div>
+                    <fieldset><legend>معلومات الطالب الأساسية</legend><div class="form-grid"><div class="input-group"><label for="fullName">الاسم الكامل</label><input type="text" id="fullName" name="fullName" required></div><div class="input-group"><label for="nationalId">الرقم القومي</label><input type="text" id="nationalId" name="nationalId" required></div><div class="input-group"><label for="birthDate">تاريخ الميلاد</label><input type="date" id="birthDate" name="birthDate" required></div><div class="input-group"><label for="nationality">الجنسية</label><input type="text" id="nationality" name="nationality" required></div><div class="input-group"><label>الجنس</label><div class="radio-group"><label><input type="radio" name="gender" value="ذكر" required> ذكر</label><label><input type="radio" name="gender" value="أنثى" required> أنثى</label></div></div><div class="input-group"><label for="applyingForGrade">المرحلة الدراسية المُقدَّم عليها</label><select id="applyingForGrade" name="applyingForGrade" required><option value="">اختر...</option><option value="KG1">روضة 1</option><option value="KG2">روضة 2</option><option value="Grade1">الصف الأول الابتدائي</option></select></div></div></fieldset>
+                    <fieldset><legend>بيانات ولي الأمر</legend><div class="form-grid"><div class="input-group"><label for="parentName">اسم ولي الأمر</label><input type="text" id="parentName" name="parentName" required></div><div class="input-group"><label for="parentPhone">رقم هاتف ولي الأمر</label><input type="tel" id="parentPhone" name="parentPhone" required></div><div class="input-group"><label for="email">البريد الإلكتروني</label><input type="email" id="email" name="email" required></div><div class="input-group"><label for="address">العنوان</label><input type="text" id="address" name="address" required></div></div></fieldset>
+                    <fieldset><legend>معلومات إضافية</legend><div class="input-group full-width"><label for="previousSchool">المدرسة السابقة (إن وجدت)</label><input type="text" id="previousSchool" name="previousSchool"></div><div class="input-group full-width"><label for="medicalInfo">معلومات طبية هامة</label><textarea id="medicalInfo" name="medicalInfo" rows="3"></textarea></div></fieldset>
+                    <button type="submit" id="submitBtn"><span class="btn-text">إرسال البيانات</span><span class="btn-loader" style="display: none;">جاري الإرسال...</span></button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer"><div class="container"><p>&copy; 2024 School Master. جميع الحقوق محفوظة.</p></div></footer>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

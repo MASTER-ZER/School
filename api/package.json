@@ -1,0 +1,12 @@
+{
+  "name": "school-master-website",
+  "version": "1.0.0",
+  "description": "A secure school registration system.",
+  "main": "index.html",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
